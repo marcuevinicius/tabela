@@ -1,0 +1,16 @@
+th ,td{
+    border: 3px solid #333;
+    padding: 8px;
+    text-align: left;
+}
+th{
+    background-color: gray;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.titulo{
+text-align: center;
+}
